@@ -1,4 +1,3 @@
-## Introducción
 El Proyecto GPS Tracker es el proyecto final de la materia de Arquitectura en Redes IoT - Enrutamiento - Sistemas de Localización (GNSS) de la Tecnicatura de Telecomunicaciones. El objetivo principal de este proyecto es implementar un sistema de localización basado en un GPS Tracker utilizando el microcontrolador ESP32.
 
 El GPS Tracker es un dispositivo que utiliza tecnología de posicionamiento global (GNSS) para determinar la ubicación geográfica precisa en tiempo real. En el marco de esta materia, se ha planteado el desafío de diseñar, simular y desarrollar un GPS Tracker funcional, utilizando el ESP32 como plataforma de hardware.
