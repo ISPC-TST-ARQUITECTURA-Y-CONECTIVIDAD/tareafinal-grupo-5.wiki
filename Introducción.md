@@ -8,5 +8,5 @@ En esta wiki, encontrarás información detallada sobre la configuración del en
 
 ¡Explora cada sección para obtener más detalles sobre el Proyecto GPS Tracker y su implementación en el contexto de la materia de Arquitectura en Redes IoT - Enrutamiento - Sistemas de Localización (GNSS)!
 
-[<-- Volver al Home](proyecto-gps-tracker-wiki)
+[<-- Volver al Home](Home)
 
