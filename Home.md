@@ -2,7 +2,7 @@
 
 ¡Bienvenido/a a la wiki del Proyecto Final de la materia de Arquitectura y Conectividad de la Tecnicatura de Telecomunicaciones! En esta wiki encontrarás toda la documentación relacionada con el desarrollo e implementación de nuestro Sistema de Localización GPS Tracker basado en redes IoT y sistemas de localización GNSS. A continuación, se muestra una lista de secciones disponibles en esta wiki:
 
-- [Introducción](#introducción)
+- [Introducción](introducción)
 - [Configuración del entorno de desarrollo](#configuración-del-entorno-de-desarrollo)
 - [Diseño del proyecto](#diseño-del-proyecto)
 - [Simulación del GPS Tracker](#simulación-del-gps-tracker)
