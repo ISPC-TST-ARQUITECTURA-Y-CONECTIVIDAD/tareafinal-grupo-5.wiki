@@ -15,6 +15,6 @@ El diseño del proyecto se basa en los siguientes aspectos:
 
 Recuerda que el diseño del proyecto se centra principalmente en la comunicación entre el dispositivo GPS Tracker, el broker MQTT y las aplicaciones de visualización existentes. La ausencia de un diseño de interfaz de usuario personalizado se compensa utilizando aplicaciones ya desarrolladas que ofrecen funcionalidades de visualización de mapas y datos geográficos.
 
-[Volver al Home](HOME)
+[<-- Volver al Home](HOME)
 
 Continúa explorando las secciones siguientes para obtener más información sobre la simulación del GPS Tracker, la conexión de dispositivos y el desarrollo del código fuente.
