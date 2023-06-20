@@ -31,4 +31,7 @@ En esta sección, se detalla la configuración del entorno de desarrollo necesar
 
 5. **Conexión del ESP32:** Antes de comenzar a programar, se debe conectar el ESP32 al ordenador mediante un cable USB. Asegurarse de que el ESP32 esté correctamente alimentado y conectado al puerto USB del ordenador.
 
-Una vez completada la configuración del entorno de desarrollo, estarás listo para empezar a programar y desarrollar el proyecto GPS Tracker con el ESP32. Asegúrate de guardar todos los cambios y mantener actualizado el entorno de desarrollo a medida que se av
+Una vez completada la configuración del entorno de desarrollo, estarás listo para empezar a programar y desarrollar el proyecto GPS Tracker con el ESP32. Asegúrate de guardar todos los cambios y mantener actualizado el entorno de desarrollo a medida que se avanza en el proyecto.
+
+[<-- Volver al Home](home)
+
